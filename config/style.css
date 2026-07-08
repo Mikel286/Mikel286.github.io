@@ -42,6 +42,27 @@ section {
   margin: 40px 0;
 }
 
+.thecnologies{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#technologies div{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+}
+
+#technologies div img{
+  width: 100px;
+  height: 100px;
+}
+
 .projects {
   display: flex;
   flex-wrap: wrap;
