@@ -1,0 +1,64 @@
+
+/* ----------------------General--------------------------- */
+
+:root{
+  --primary-background-color: #010810;
+  --secundary-background-color: #08111b;
+
+  --primary-text-color: #ffffff;
+  --secundary-text-color: #3a9ae3;
+
+  --primary-border-color: #25d3e5;
+
+  --primary-padding-size: 24px;
+
+  --primary-font-family: 'Arial'}
+
+body{
+  margin: 0;
+  height: 100vh;
+  background-color: var(--primary-background-color);
+  font-family: var(--primary-font-family);
+  width: 100vw;}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+header{
+  width: 80vw;
+}
+
+body, header, #links{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;}
+
+header, #links{
+  flex-direction: row;
+}
+
+/* ----------------------Header--------------------------- */
+
+header{
+  color: var(--secundary-text-color);
+  gap: 200PX;
+  font-size: 1.5em;
+  border: 2px solid var(--primary-border-color);
+  padding: var(--primary-padding-size);}
+
+#username span{
+  font-size: 1.8em;
+  color: var(--primary-text-color);}
+
+#links a{
+  margin: 8px;
+  text-decoration: none;
+  color: var(--primary-text-color);
+  transition: background-color 0.3s ease;}
+
+#links a:hover{
+  color: var(--secundary-text-color);
+  text-decoration: underline;
+}
